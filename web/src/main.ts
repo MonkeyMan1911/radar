@@ -5,7 +5,7 @@ import "./style.css";
 // CONFIGURATION
 // ----------------------------------
 
-const PICO_IP = "172.20.10.3";
+const PICO_IP = "IP";
 const WS_URL = `ws://${PICO_IP}:8765`;
 
 const MAX_DISTANCE = 90;
