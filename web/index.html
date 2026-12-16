@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radar Scanner</title>
+</head>
+<body>
+    <div id="app">
+        <header>
+            <div>
+                <h1>RADAR SYSTEM</h1>
+                <p>LIVE SCANNING INTERFACE</p>
+            </div>
+
+            <div class="connection">
+                <span id="status-dot"></span>
+                <span id="status">CONNECTING</span>
+            </div>
+        </header>
+
+        <main>
+            <section class="radar-container">
+                <canvas id="game"></canvas>
+            </section>
+
+            <aside>
+                <div class="panel">
+                    <h2>LIVE DATA</h2>
+
+                    <div class="reading">
+                        <span>ANGLE</span>
+                        <strong id="angle">---</strong>
+                    </div>
+
+                    <div class="reading">
+                        <span>DISTANCE</span>
+                        <strong id="distance">---</strong>
+                    </div>
+
+                    <div class="reading">
+                        <span>DETECTIONS</span>
+                        <strong id="detections">0</strong>
+                    </div>
+                </div>
+
+                <div class="panel">
+                    <h2>SYSTEM</h2>
+
+                    <div class="reading">
+                        <span>WEBSOCKET</span>
+                        <strong id="socket-state">OFFLINE</strong>
+                    </div>
+
+                    <div class="reading">
+                        <span>LAST UPDATE</span>
+                        <strong id="last-update">---</strong>
+                    </div>
+                </div>
+
+                <div class="panel">
+                    <h2>CONTROLS</h2>
+                    <button id="clear-button">CLEAR DETECTIONS</button>
+                </div>
+            </aside>
+        </main>
+
+        <footer>
+            <span>RASPBERRY PI PICO 2 W</span>
+            <span>MAX RANGE: 90 CM</span>
+            <span>RADAR v1.0</span>
+        </footer>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
